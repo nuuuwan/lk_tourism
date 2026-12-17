@@ -2,15 +2,15 @@
   "doc_class_label": "lk_tourism_monthly_reports",
   "doc_class_emoji": "\ud83c\udf34",
   "doc_class_description": "Report on Monthly Tourist Arrivals to Sri Lanka.",
-  "time_updated": "2026-12-17 12:35:37",
-  "n_docs": 141,
-  "n_docs_with_pdfs": 140,
-  "n_docs_with_text": 140,
+  "time_updated": "2026-12-17 13:03:57",
+  "n_docs": 142,
+  "n_docs_with_pdfs": 141,
+  "n_docs_with_text": 141,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2015-01-01",
-  "date_str_max": "2026-10-01",
-  "dataset_size": 372171164,
+  "date_str_max": "2026-11-01",
+  "dataset_size": 374315336,
   "url_source_list": [
     "https://sltda.gov.lk",
     "https://www.sltda.gov.lk"
@@ -22,12 +22,12 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_tourism_monthly_reports",
-    "doc_id": "2026-10-01-2026-10-01",
-    "num": "2026-10-01",
-    "date_str": "2026-10-01",
-    "description": "Arrivals Report October 2026",
+    "doc_id": "2026-11-01-2026-11-01",
+    "num": "2026-11-01",
+    "date_str": "2026-11-01",
+    "description": "Arrivals Report November 2026",
     "url_metadata": "https://www.sltda.gov.lk/en/monthly-tourist-arrivals-reports-2026",
     "lang": "en",
-    "url_pdf": "https://www.sltda.gov.lk/storage/common_media/MonthlyTouristArrivalsFinalOctober2026.11.11.pdf"
+    "url_pdf": "https://www.sltda.gov.lk/storage/common_media/MonthlyTouritsArrivalsReport-November-2026.pdf"
   }
 }

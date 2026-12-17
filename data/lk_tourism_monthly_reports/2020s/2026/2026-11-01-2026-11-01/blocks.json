@@ -1,0 +1,8999 @@
+[
+  {
+    "page_number": 0,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      72.02,
+      378.05,
+      534.15,
+      728.5
+    ],
+    "text": "Introduction The following document provides a synthesis of the most recent November 2026 international visitor arrivals data sourced from the Department of Immigration & Emigration. The data is current as of 30th November 2026, and subject to change. The data provides an overview of month on month and annual changes in visitor arrivals to Sri Lanka from international source markets. The data is meant to provide an overview of how travel and tourism is performing to Sri Lanka. This report is developed by the Research & International Relations Division at Sri Lanka Tourism Development Authority (SLTDA). Questions, comments and feedback are welcome and will support the future amendment and enhancement of the report to ensure it meets the data and insights needs of Sri Lanka\u2019s Government and industry stakeholders.",
+    "fonts": [
+      "ArialMT",
+      "Calibri",
+      "Calibri-Bold",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      6.960000038146973,
+      11.039999961853027,
+      12.960000038146973,
+      36.0
+    ]
+  },
+  {
+    "page_number": 2,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 2,
+    "bbox": [
+      72.02,
+      59.72,
+      379.49,
+      99.86
+    ],
+    "text": "Table of Contents",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0,
+      36.0
+    ]
+  },
+  {
+    "page_number": 2,
+    "bbox": [
+      72.02,
+      120.89,
+      519.48,
+      135.34
+    ],
+    "text": "Summary--------------------------------------------------------------------------------------- 1",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.960000038146973
+    ]
+  },
+  {
+    "page_number": 2,
+    "bbox": [
+      72.02,
+      145.13,
+      519.48,
+      159.58
+    ],
+    "text": "Tourist arrivals by region and percentage share, November 2026------------- 2",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.960000038146973
+    ]
+  },
+  {
+    "page_number": 2,
+    "bbox": [
+      72.02,
+      169.25,
+      518.52,
+      183.7
+    ],
+    "text": "Top primary markets and top potential markets, November 2026-------------- 3",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.960000038146973
+    ]
+  },
+  {
+    "page_number": 2,
+    "bbox": [
+      72.02,
+      193.37,
+      518.52,
+      207.82
+    ],
+    "text": "Top ten source markets, November 2026------------------------------------------- 5",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.960000038146973
+    ]
+  },
+  {
+    "page_number": 2,
+    "bbox": [
+      72.02,
+      217.49,
+      518.52,
+      231.94
+    ],
+    "text": "Top ten Source markets, January to November 2026----------------------------- 7",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.960000038146973
+    ]
+  },
+  {
+    "page_number": 2,
+    "bbox": [
+      72.02,
+      241.61,
+      515.19,
+      256.06
+    ],
+    "text": "Tourist arrivals by purpose of visit, November 2026-------------------------------- 9",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.960000038146973
+    ]
+  },
+  {
+    "page_number": 2,
+    "bbox": [
+      72.02,
+      257.27,
+      524.73,
+      294.61
+    ],
+    "text": "Sri Lanka\u2019s Tourism Landscape: Mapping the Distribution of Tourism Activities and Registered Accommodation Capacity -------------------------------------------12",
+    "fonts": [
+      "Calibri",
+      "Helvetica"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.960000038146973
+    ]
+  },
+  {
+    "page_number": 2,
+    "bbox": [
+      72.02,
+      305.6,
+      520.68,
+      320.05
+    ],
+    "text": "International tourist arrivals by country of residence 2026------------------------14",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.960000038146973
+    ]
+  },
+  {
+    "page_number": 2,
+    "bbox": [
+      72.02,
+      329.72,
+      520.92,
+      344.17
+    ],
+    "text": "Main last departure airports and airlines to Sri Lanka, November 2026------17",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.960000038146973
+    ]
+  },
+  {
+    "page_number": 2,
+    "bbox": [
+      72.02,
+      353.84,
+      516.84,
+      384.37
+    ],
+    "text": "Top ten markets versus main last departure airports and Main airlines to Sri Lanka November 2026----------------------------------------------------------------- 20",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.960000038146973
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      72.02,
+      94.63,
+      178.47,
+      119.11
+    ],
+    "text": "Summary",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      21.959999084472656
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      72.02,
+      129.56,
+      286.76,
+      262.1
+    ],
+    "text": "Sri Lanka recorded a total of 2,082,843 tourist arrivals during January\u2013November 2026, compared with 2,103,593 arrivals during the corresponding period in 2025, representing a marginal decline of approximately 1.0%. The monthly performance indicates mixed trends throughout the year.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      72.02,
+      271.55,
+      286.91,
+      463.63
+    ],
+    "text": "During the first two months of 2026, tourist arrivals recorded strong growth, increasing by 9.7% in January and 16.2% in February compared with the corresponding months of 2025. However, arrivals declined significantly in March (-19.8%) and April (-22.3%), resulting in a contraction in overall arrivals during the first half of the year. This decline was followed by a recovery in May, with arrivals increasing by 9.6%, although negative growth continued in June (-9.9%).",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      72.02,
+      473.17,
+      286.97,
+      546.19
+    ],
+    "text": "During the third quarter, arrivals remained slightly below the previous year's levels, with declines of 1.7% in July, 3.3% in August and 0.3% in September. A gradual improvement was",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      303.79,
+      129.56,
+      518.57,
+      187.58
+    ],
+    "text": "observed during the final quarter, with arrivals increasing by 2.1% in October and 3.6% in November compared with the corresponding months of 2025.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      303.79,
+      197.12,
+      518.69,
+      543.79
+    ],
+    "text": "India, Russia, the United Kingdom, China and Germany were the leading source markets for Sri Lanka in November 2026, accounting for a significant share of tourist arrivals during the month. Despite the gradual improvement in arrivals during the latter part of the year, the overall tourism performance has been influenced by global economic and geopolitical uncertainties, rising travel costs and changing travel preferences, with tourists increasingly prioritising value for money and more accessible destinations. In this context, strengthening promotional efforts in key source markets, diversifying the market base and enhancing Sri Lanka's competitiveness as a value-for-money destination will be important to sustain growth momentum and improve tourism performance in the coming months.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      77.66,
+      580.26,
+      110.43,
+      604.56
+    ],
+    "text": "Month",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      149.9,
+      580.26,
+      174.9,
+      604.56
+    ],
+    "text": "2025",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      212.21,
+      580.26,
+      237.18,
+      604.56
+    ],
+    "text": "2026",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      274.75,
+      580.26,
+      314.11,
+      617.88
+    ],
+    "text": "% Change 2026/25",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      77.66,
+      629.97,
+      308.96,
+      805.85
+    ],
+    "text": "January 252,761 277,327 9.7 February 240,217 279,328 16.2 March 229,298 183,979 (19.8) April 174,608 135,643 (22.3) May 132,919 145,745 9.6 June 138,241 124,551 (9.9) July 200,244 196,845 (1.7) August 198,235 191,704 (3.3) September 158,971 158,557 (0.3) October 165,193 168,625 2.1 November 212,906 220,539 3.6 December 258,928 TOTAL 2,362,521 2,082,843",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      349.87,
+      736.07,
+      576.42,
+      751.72
+    ],
+    "text": "Tourist Arrivals November | 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      14.039999961853027
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      396.1,
+      762.16,
+      534.46,
+      803.74
+    ],
+    "text": "220,539",
+    "fonts": [
+      "Calibri",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      36.0
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      582.84,
+      39.69,
+      592.03,
+      52.0
+    ],
+    "text": "1",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 3,
+    "bbox": [
+      75.02,
+      558.04,
+      331.22,
+      570.35
+    ],
+    "text": "Table 1. Monthly tourist arrivals, November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      72.02,
+      54.63,
+      481.64,
+      74.7
+    ],
+    "text": "Tourist arrivals by region and percentage share",
+    "fonts": [
+      "Calibri",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      18.0
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      248.45,
+      81.43,
+      387.65,
+      105.91
+    ],
+    "text": "November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      18.0,
+      21.959999084472656
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      72.02,
+      116.31,
+      443.92,
+      131.97
+    ],
+    "text": "Map 1. Tourist arrivals by region and percentage share",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      14.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      582.96,
+      5.49,
+      592.15,
+      17.8
+    ],
+    "text": "2",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      433.18,
+      212.27,
+      480.29,
+      238.14
+    ],
+    "text": "ASIA & PACIFIC",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      435.34,
+      239.51,
+      478.13,
+      251.82
+    ],
+    "text": "113,861",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      439.66,
+      253.22,
+      473.36,
+      265.97
+    ],
+    "text": "51.6%",
+    "fonts": [
+      "Calibri",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      324.67,
+      157.91,
+      374.18,
+      170.22
+    ],
+    "text": "EUROPE",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      331.39,
+      171.59,
+      368.06,
+      183.9
+    ],
+    "text": "93,478",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      332.59,
+      185.27,
+      366.29,
+      198.02
+    ],
+    "text": "42.4%",
+    "fonts": [
+      "Calibri",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      311.83,
+      306.14,
+      357.12,
+      318.45
+    ],
+    "text": "MIDDLE",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      318.31,
+      319.82,
+      350.66,
+      332.13
+    ],
+    "text": "EAST",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      319.27,
+      333.5,
+      349.82,
+      345.81
+    ],
+    "text": "2,058",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      320.47,
+      347.06,
+      348.05,
+      359.81
+    ],
+    "text": "0.9%",
+    "fonts": [
+      "Calibri",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      205.85,
+      309.02,
+      250.44,
+      321.33
+    ],
+    "text": "AFRICA",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      212.93,
+      322.7,
+      243.48,
+      335.01
+    ],
+    "text": "1,758",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      214.13,
+      336.38,
+      241.71,
+      349.13
+    ],
+    "text": "0.8%",
+    "fonts": [
+      "Calibri",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      62.9,
+      294.38,
+      127.65,
+      306.69
+    ],
+    "text": "AMERICAS",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      79.7,
+      308.06,
+      110.25,
+      320.37
+    ],
+    "text": "9,384",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      80.9,
+      321.62,
+      108.48,
+      334.37
+    ],
+    "text": "4.3%",
+    "fonts": [
+      "Calibri",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      60.02,
+      421.91,
+      542.83,
+      479.95
+    ],
+    "text": "The regional distribution of tourist arrivals to Sri Lanka in November 2026 indicates that Asia and the Pacific continued to be the largest source region, accounting for 113,861 arrivals (51.6%) out of the total 220,539 visitors recorded during the month. This highlights the continued importance of regional markets in driving Sri Lanka's tourism demand.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      60.02,
+      489.49,
+      542.87,
+      577.39
+    ],
+    "text": "Europe was the second-largest source region, contributing 93,478 arrivals (42.4%). Together, Asia and the Pacific and Europe accounted for approximately 94% of total arrivals, demonstrating the significant reliance of Sri Lanka's tourism industry on these two regions. However, the rising cost of living and economic pressures in some European markets could influence consumers' travel budgets and potentially affect demand for long-haul travel in the coming months.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      60.02,
+      586.81,
+      543.01,
+      630.1
+    ],
+    "text": "The Americas contributed 9,384 arrivals (4.3%), while the Middle East accounted for 2,058 arrivals (0.9%). Africa recorded the lowest share, with 1,758 visitors, representing 0.8% of total arrivals.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 4,
+    "bbox": [
+      60.02,
+      639.52,
+      542.72,
+      712.54
+    ],
+    "text": "Overall, the figures highlight the concentration of Sri Lanka's tourism demand in Asian and European markets. While maintaining strong engagement with established regional markets, particularly India and China, remains important, continued efforts to diversify source markets and strengthen Sri Lanka's appeal across emerging markets will be essential to building a more balanced and resilient tourism industry.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      113.9,
+      51.05,
+      522.22,
+      75.53
+    ],
+    "text": "Top primary markets and top potential markets",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      18.0,
+      21.959999084472656
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      172.25,
+      76.9,
+      460.28,
+      94.69
+    ],
+    "text": "Top primary markets, November 2026",
+    "fonts": [
+      "Calibri",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      15.960000038146973
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      267.53,
+      432.85,
+      284.21,
+      446.23
+    ],
+    "text": "06",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      262.85,
+      500.65,
+      279.53,
+      514.03
+    ],
+    "text": "07",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      260.69,
+      577.09,
+      277.37,
+      590.47
+    ],
+    "text": "08",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      265.85,
+      637.84,
+      282.53,
+      651.22
+    ],
+    "text": "09",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      265.85,
+      702.28,
+      282.53,
+      715.66
+    ],
+    "text": "10",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      543.84,
+      116.6,
+      560.5,
+      129.98
+    ],
+    "text": "11",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      541.08,
+      180.08,
+      557.74,
+      193.46
+    ],
+    "text": "12",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      539.64,
+      240.92,
+      556.3,
+      254.3
+    ],
+    "text": "13",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      539.52,
+      303.83,
+      556.18,
+      317.21
+    ],
+    "text": "14",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      538.08,
+      370.19,
+      554.74,
+      383.57
+    ],
+    "text": "15",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      539.64,
+      438.25,
+      556.3,
+      451.63
+    ],
+    "text": "16",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      538.56,
+      503.89,
+      555.22,
+      517.27
+    ],
+    "text": "17",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      537.72,
+      575.65,
+      554.38,
+      589.03
+    ],
+    "text": "18",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      540.96,
+      641.92,
+      557.62,
+      655.3
+    ],
+    "text": "19",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      541.56,
+      705.52,
+      558.22,
+      718.9
+    ],
+    "text": "20",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      161.54,
+      107.0,
+      189.8,
+      120.38
+    ],
+    "text": "India",
+    "fonts": [
+      "Helvetica,Bold",
+      "Helvetica,BoldItalic"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      92.42,
+      114.13,
+      280.24,
+      135.86
+    ],
+    "text": "Arrivals: 68,096 / % Share: 30.9 01",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold",
+      "Helvetica,Italic"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      11.039999961853027,
+      12.0,
+      15.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      117.14,
+      170.48,
+      228.8,
+      183.86
+    ],
+    "text": "Russian Federation",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      97.34,
+      179.24,
+      280.01,
+      198.78
+    ],
+    "text": "Arrivals: 20,000 / % Share: 9.1 02",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      96.14,
+      233.12,
+      280.37,
+      260.66
+    ],
+    "text": "United Kingdom Arrivals: 14,910 / % Share: 6.8 03",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      96.26,
+      290.63,
+      280.37,
+      318.17
+    ],
+    "text": "China Arrivals: 12,545 / % Share: 5.7 04",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      97.1,
+      356.99,
+      278.09,
+      384.53
+    ],
+    "text": "Germany Arrivals: 12,480 / % Share: 5.7 05",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      98.18,
+      425.75,
+      251.07,
+      453.31
+    ],
+    "text": "Australia Arrivals: 10,119 / % Share: 4.6",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      101.9,
+      492.13,
+      249.27,
+      519.79
+    ],
+    "text": "France Arrivals: 7,707 / % Share: 3.5",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      100.7,
+      566.29,
+      248.07,
+      593.95
+    ],
+    "text": "United States Arrivals: 5,742 / % Share: 2.6",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      371.11,
+      697.24,
+      523.27,
+      738.58
+    ],
+    "text": "Kazakhstan Arrivals: 1,689 / % Share: 0.8",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      377.59,
+      630.43,
+      524.98,
+      659.5
+    ],
+    "text": "Malaysia Arrivals: 2,313 / % Share: 1.0",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      377.71,
+      567.61,
+      525.1,
+      595.15
+    ],
+    "text": "Switzerland Arrivals: 2,505 / % Share: 1.1",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      376.87,
+      496.69,
+      524.26,
+      524.23
+    ],
+    "text": "Japan Arrivals: 2,610 / % Share: 1.2",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      374.23,
+      429.61,
+      521.62,
+      457.15
+    ],
+    "text": "Pakistan Arrivals: 2,751 / % Share: 1.2",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      380.47,
+      293.99,
+      527.86,
+      321.65
+    ],
+    "text": "Canada Arrivals: 2,906 / % Share: 1.3",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      379.51,
+      230.96,
+      526.9,
+      258.62
+    ],
+    "text": "Netherlands Arrivals: 3,009 / % Share: 1.4",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      379.15,
+      168.8,
+      526.54,
+      196.34
+    ],
+    "text": "Bangladesh Arrivals: 3,630 / % Share: 1.6",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      380.59,
+      107.84,
+      527.98,
+      135.38
+    ],
+    "text": "Spain Arrivals: 3,643 / % Share: 1.7",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      33.48,
+      758.84,
+      565.96,
+      782.43
+    ],
+    "text": "Note: The top primary markets for Sri Lanka have been identified using visitor arrivals. The intention is to track these source markets on a go-forward basis to understand future performance of Sri Lanka\u2019s tourism economy.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      376.63,
+      358.07,
+      524.59,
+      385.29
+    ],
+    "text": "Italy Arrivals: 2,781 / % Share: 1.3",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      101.9,
+      628.24,
+      249.27,
+      655.78
+    ],
+    "text": "Poland Arrivals: 4,276 / % Share: 1.9",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      101.78,
+      691.36,
+      249.15,
+      718.9
+    ],
+    "text": "Maldives Arrivals: 4,043 / % Share: 1.8",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 5,
+    "bbox": [
+      579.96,
+      7.53,
+      589.15,
+      19.84
+    ],
+    "text": "3",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      149.9,
+      54.63,
+      480.37,
+      74.7
+    ],
+    "text": "Top potential markets, November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      18.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      278.83,
+      102.56,
+      295.49,
+      115.94
+    ],
+    "text": "21",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      277.63,
+      175.28,
+      294.29,
+      188.66
+    ],
+    "text": "22",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      276.55,
+      245.12,
+      293.21,
+      258.5
+    ],
+    "text": "23",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      277.63,
+      316.07,
+      294.29,
+      329.45
+    ],
+    "text": "24",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      275.35,
+      384.71,
+      292.01,
+      398.09
+    ],
+    "text": "25",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      553.08,
+      101.48,
+      569.74,
+      114.86
+    ],
+    "text": "26",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      553.32,
+      173.96,
+      569.98,
+      187.34
+    ],
+    "text": "27",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      555.0,
+      245.12,
+      571.66,
+      258.5
+    ],
+    "text": "28",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      552.48,
+      315.59,
+      569.14,
+      328.97
+    ],
+    "text": "29",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      551.64,
+      386.39,
+      568.3,
+      399.77
+    ],
+    "text": "30",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      44.16,
+      458.34,
+      561.09,
+      481.8
+    ],
+    "text": "Note: The top potential markets for Sri Lanka have been identified using visitor arrivals data. The intention is to track these source markets on a go-forward basis to understand future performance of Sri Lanka\u2019s tourism economy.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      113.42,
+      94.64,
+      260.79,
+      122.3
+    ],
+    "text": "Czech Republic Arrivals: 1,668 / % Share: 0.8",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      113.42,
+      164.0,
+      260.79,
+      191.54
+    ],
+    "text": "Israel Arrivals: 1,481 / % Share: 0.7",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      111.38,
+      237.08,
+      258.75,
+      264.65
+    ],
+    "text": "Belarus Arrivals: 1,466 / % Share: 0.7",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      112.58,
+      305.99,
+      259.95,
+      333.53
+    ],
+    "text": "Austria Arrivals: 1,431 / % Share: 0.6",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      113.78,
+      377.27,
+      257.55,
+      404.93
+    ],
+    "text": "Singapore Arrivals: 1,430 / % Share 0.6",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      389.02,
+      96.32,
+      536.38,
+      123.86
+    ],
+    "text": "Belgium Arrivals: 1,343 / % Share: 0.6",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      388.3,
+      170.6,
+      535.66,
+      198.14
+    ],
+    "text": "Sweden Arrivals: 1,191 / % Share: 0.5",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      392.02,
+      238.16,
+      539.38,
+      265.73
+    ],
+    "text": "Denmark Arrivals: 1,179 / % Share: 0.5",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      390.46,
+      307.55,
+      537.82,
+      335.09
+    ],
+    "text": "New Zealand Arrivals: 1,101 / % Share: 0.5",
+    "fonts": [
+      "Calibri",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      393.34,
+      377.75,
+      541.27,
+      403.77
+    ],
+    "text": "Thailand Arrivals: 1,014 / % Share: 0.5",
+    "fonts": [
+      "ArialMT",
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 6,
+    "bbox": [
+      581.4,
+      4.05,
+      590.59,
+      16.36
+    ],
+    "text": "4",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      72.02,
+      54.91,
+      368.12,
+      83.95
+    ],
+    "text": "Top ten source markets",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973,
+      26.040000915527344
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      72.02,
+      94.92,
+      225.46,
+      117.27
+    ],
+    "text": "November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      20.040000915527344
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      72.02,
+      127.52,
+      561.38,
+      200.42
+    ],
+    "text": "India strengthened its position as Sri Lanka's leading source market in November 2026, recording 68,096 arrivals, an increase of 32.5% compared with the same month in 2025. This strong growth highlights the continued importance of the Indian market to Sri Lanka's tourism industry. Russia remained the second-largest source market, with 20,000 arrivals, although this represented a decline of 19.8% year-on-year.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      72.02,
+      209.96,
+      561.18,
+      268.01
+    ],
+    "text": "The United Kingdom ranked third, recording 14,910 arrivals, reflecting an 11.9% decline compared with November 2025. In contrast, China recorded a positive performance, with 12,545 arrivals, accounting for approximately 5.7% of total arrivals and registering a significant growth of 36.1%.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      72.02,
+      277.55,
+      561.38,
+      395.21
+    ],
+    "text": "Among the other leading source markets, Australia, the United States and the Maldives recorded year-on-year growth, while Germany, France and Poland experienced declines of 14%, 8.9% and 19.8%, respectively. Overall, the performance of Sri Lanka's major source markets was mixed, with strong growth from India, China and other emerging markets helping to balance the declines recorded in several European markets. These trends highlight the importance of maintaining promotional efforts in markets demonstrating strong growth while strengthening market development and recovery initiatives in markets experiencing a decline.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      72.02,
+      427.55,
+      426.32,
+      440.93
+    ],
+    "text": "Chart 1. Top ten source markets to Sri Lanka, November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      582.48,
+      5.13,
+      591.67,
+      17.44
+    ],
+    "text": "5",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      419.57,
+      482.8,
+      482.29,
+      493.9
+    ],
+    "text": "India, 30.9, %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      431.78,
+      647.34,
+      498.49,
+      658.44
+    ],
+    "text": "Russia, 9.1, %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      396.94,
+      690.23,
+      479.65,
+      701.33
+    ],
+    "text": "United Kingdom,",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      422.86,
+      701.75,
+      451.16,
+      712.85
+    ],
+    "text": "6.8, %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      207.02,
+      721.45,
+      380.84,
+      737.43
+    ],
+    "text": "China , 5.7, %Germany, 5.7, %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      118.22,
+      709.53,
+      194.86,
+      720.63
+    ],
+    "text": "Australia, 4.6, %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      83.42,
+      681.88,
+      150.13,
+      692.98
+    ],
+    "text": "France, 3.5, %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      63.84,
+      639.78,
+      133.09,
+      650.88
+    ],
+    "text": "United States,",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      85.8,
+      651.3,
+      108.45,
+      662.4
+    ],
+    "text": "2.6%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      63.12,
+      610.62,
+      124.65,
+      621.72
+    ],
+    "text": "Poland, 1.9%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      63.19,
+      584.13,
+      136.36,
+      595.23
+    ],
+    "text": "Maldives, 1.8,%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 7,
+    "bbox": [
+      83.86,
+      485.89,
+      155.46,
+      496.99
+    ],
+    "text": "Others, 27.5, %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      72.02,
+      54.42,
+      439.64,
+      67.8
+    ],
+    "text": "Table 2. Top ten source markets to Sri Lanka, November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      78.98,
+      91.31,
+      111.72,
+      130.34
+    ],
+    "text": "Rank",
+    "fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      135.14,
+      91.31,
+      199.09,
+      141.86
+    ],
+    "text": "Country of Residence",
+    "fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      246.05,
+      77.49,
+      349.49,
+      111.86
+    ],
+    "text": "Tourist arrivals (November 2026)",
+    "fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      382.03,
+      77.49,
+      428.12,
+      109.58
+    ],
+    "text": "Tourist arrivals",
+    "fonts": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      226.37,
+      112.43,
+      265.11,
+      142.34
+    ],
+    "text": "By Air",
+    "fonts": [
+      "Arial-BoldMT"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      279.31,
+      112.43,
+      322.73,
+      142.34
+    ],
+    "text": "By Sea",
+    "fonts": [
+      "Arial-BoldMT"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      336.79,
+      112.43,
+      368.81,
+      142.34
+    ],
+    "text": "Total",
+    "fonts": [
+      "Arial-BoldMT"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      378.79,
+      112.43,
+      444.2,
+      135.38
+    ],
+    "text": "November",
+    "fonts": [
+      "Arial-BoldMT"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      394.9,
+      135.8,
+      424.88,
+      149.18
+    ],
+    "text": "2025",
+    "fonts": [
+      "Arial-BoldMT"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      457.54,
+      112.88,
+      529.06,
+      126.26
+    ],
+    "text": "Percentage",
+    "fonts": [
+      "Arial-BoldMT"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      457.54,
+      126.68,
+      532.4,
+      153.86
+    ],
+    "text": "Change (2026/2025)",
+    "fonts": [
+      "Arial-BoldMT"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      87.02,
+      154.28,
+      522.58,
+      328.13
+    ],
+    "text": "November 1 India 66,434 1,662 68,096 51,391 32.5 2 Russia 19,999 1 20,000 24,953 (19.8) 3 United Kingdom 14,902 8 14,910 16,915 (11.9) 4 China 12,537 8 12,545 9,217 36.1 5 Germany 12,476 4 12,480 14,518 (14.0) 6 Australia 10,119 0 10,119 9,384 7.8 7 France 7,707 0 7,707 8,459 (8.9) 8 United States 5,264 478 5,742 5,284 8.7 9 Poland 4,276 0 4,276 5,331 (19.8) 10",
+    "fonts": [
+      "Arial-BoldMT",
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      120.62,
+      314.42,
+      504.94,
+      330.53
+    ],
+    "text": "Maldives 4,042 1 4,043 2,357 71.5",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      36.0,
+      335.15,
+      563.5,
+      393.17
+    ],
+    "text": "Chart 2: Comparison of arrivals from top ten markets to Sri Lanka, November / Oct\u2013 2026",
+    "fonts": [
+      "Arial-BoldMT",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      580.44,
+      7.41,
+      589.63,
+      19.72
+    ],
+    "text": "6",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      77.09,
+      598.04,
+      82.09,
+      608.08
+    ],
+    "text": "0",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      54.58,
+      568.11,
+      82.12,
+      578.15
+    ],
+    "text": "10,000",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      54.58,
+      538.21,
+      82.12,
+      548.25
+    ],
+    "text": "20,000",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      54.58,
+      508.31,
+      82.12,
+      518.35
+    ],
+    "text": "30,000",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      54.58,
+      478.36,
+      82.13,
+      488.43
+    ],
+    "text": "40,000",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      9.02400016784668
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      54.58,
+      448.48,
+      82.12,
+      458.51
+    ],
+    "text": "50,000",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      54.58,
+      418.57,
+      82.12,
+      428.61
+    ],
+    "text": "60,000",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      54.58,
+      388.67,
+      82.12,
+      398.71
+    ],
+    "text": "70,000",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      102.26,
+      610.6,
+      222.99,
+      630.64
+    ],
+    "text": "INDIARUSSIAUNITED KINGDOM",
+    "fonts": [
+      "Calibri"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      237.07,
+      610.6,
+      448.91,
+      619.6
+    ],
+    "text": "CHINA GERMANY AUSTRALIAFRANCEUNITED",
+    "fonts": [
+      "Calibri"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      419.4,
+      621.64,
+      446.05,
+      630.64
+    ],
+    "text": "STATES",
+    "fonts": [
+      "Calibri"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      462.96,
+      610.6,
+      543.25,
+      619.6
+    ],
+    "text": "POLANDMALDIVES",
+    "fonts": [
+      "Calibri"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      98.83,
+      406.19,
+      123.33,
+      415.16
+    ],
+    "text": "62,211",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      145.34,
+      566.7,
+      165.4,
+      575.67
+    ],
+    "text": "6,750",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      187.3,
+      550.34,
+      256.06,
+      562.81
+    ],
+    "text": "12,40211,190",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.039999961853027,
+      8.064000129699707
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      278.04,
+      561.62,
+      342.33,
+      571.98
+    ],
+    "text": "8,0278,509",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      366.5,
+      573.62,
+      465.08,
+      592.62
+    ],
+    "text": "5,0423,749891",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      499.18,
+      576.14,
+      519.24,
+      585.11
+    ],
+    "text": "3,492",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      115.51,
+      389.18,
+      140.01,
+      398.15
+    ],
+    "text": "68,096",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      159.74,
+      528.35,
+      184.24,
+      537.32
+    ],
+    "text": "20,000",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      203.98,
+      543.09,
+      228.48,
+      552.06
+    ],
+    "text": "14,910",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      248.21,
+      549.93,
+      316.94,
+      559.09
+    ],
+    "text": "12,54512,480",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      336.67,
+      556.96,
+      361.17,
+      565.93
+    ],
+    "text": "10,119",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      383.18,
+      563.9,
+      403.27,
+      572.89
+    ],
+    "text": "7,707",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.064000129699707
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      433.99,
+      571.58,
+      549.09,
+      585.47
+    ],
+    "text": "5,7424,2764,043",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 8,
+    "bbox": [
+      260.95,
+      643.09,
+      352.46,
+      653.13
+    ],
+    "text": "OctoberNovember",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 9,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 9,
+    "bbox": [
+      72.02,
+      54.77,
+      323.69,
+      79.25
+    ],
+    "text": "Top ten source markets",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0,
+      21.959999084472656
+    ]
+  },
+  {
+    "page_number": 9,
+    "bbox": [
+      72.02,
+      89.93,
+      301.42,
+      110.0
+    ],
+    "text": "January to November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      18.0
+    ]
+  },
+  {
+    "page_number": 9,
+    "bbox": [
+      72.02,
+      111.71,
+      561.34,
+      209.9
+    ],
+    "text": "India continued to be Sri Lanka's leading source market during January\u2013November 2026, recording 567,721 arrivals, an increase of 19.6% compared with the corresponding period in 2025. India accounted for approximately 27.3% of total tourist arrivals, further strengthening its position as the country's most important source market. China ranked third, with 136,285 arrivals, recording a notable growth of 12.0%, while Australia also performed positively, increasing by 11.6% to 105,617 arrivals.",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 9,
+    "bbox": [
+      72.02,
+      219.32,
+      561.41,
+      307.25
+    ],
+    "text": "The United Kingdom remained the second-largest source market, with 188,039 arrivals, although it recorded a marginal decline of 1.9% compared with the previous year. Germany and France, two important European markets, recorded declines of 10.3% and 10.0%, respectively. More significant reductions were observed in arrivals from Russia (-30.8%), the Netherlands (-22.1%) and Bangladesh (-25.2%). The United States also experienced a relatively modest decline of 4.0%.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 9,
+    "bbox": [
+      72.02,
+      316.79,
+      561.42,
+      449.23
+    ],
+    "text": "Overall, Sri Lanka recorded 2,082,843 tourist arrivals during the first eleven months of 2026, representing a marginal decline of 1.0% compared with the 2,103,593 arrivals recorded during the corresponding period in 2025. Arrivals from the top ten source markets, excluding the 'Others' category, reflected varying growth patterns, with India, China and Australia demonstrating positive momentum while several European markets experienced declines. The figures highlight the continued importance of India and the growing contribution of China and Australia, while also indicating the need to strengthen promotional efforts in traditional European markets and diversify the source-market base to support more balanced and sustainable growth in tourist arrivals.",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 9,
+    "bbox": [
+      581.16,
+      5.97,
+      590.35,
+      18.28
+    ],
+    "text": "7",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      72.02,
+      54.42,
+      447.56,
+      67.8
+    ],
+    "text": "Table 3. Top ten markets to Sri Lanka, January to November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      72.02,
+      367.79,
+      490.69,
+      381.17
+    ],
+    "text": "Chart 3. Top ten source markets to Sri Lanka, January to November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      68.06,
+      77.75,
+      101.49,
+      102.78
+    ],
+    "text": "Rank",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      136.34,
+      77.75,
+      195.06,
+      115.38
+    ],
+    "text": "Country of Residence",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      235.25,
+      92.75,
+      324.5,
+      117.66
+    ],
+    "text": "Tourist Arrivals (Jan -November",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      264.29,
+      118.07,
+      295.46,
+      130.38
+    ],
+    "text": "2026)",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      343.15,
+      77.49,
+      431.57,
+      118.86
+    ],
+    "text": "Tourist Arrivals (Jan -November",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      370.75,
+      119.15,
+      401.93,
+      133.86
+    ],
+    "text": "2025)",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      460.3,
+      77.75,
+      522.78,
+      90.06
+    ],
+    "text": "Percentage",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      447.46,
+      90.47,
+      535.51,
+      115.38
+    ],
+    "text": "Change Jan \u2013 November",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      464.02,
+      114.92,
+      519.34,
+      128.3
+    ],
+    "text": "2026/2025",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      76.58,
+      133.16,
+      509.02,
+      296.33
+    ],
+    "text": "1 India 567,721 474,796 19.6 2 United Kingdom 188,039 191,742 (1.9) 3 China 136,285 121,671 12.0 4 Germany 117,785 131,259 (10.3) 5 Russia 109,741 158,593 (30.8) 6 Australia 105,617 94,667 11.6 7 France 91,609 101,771 (10.0) 8 United States 55,177 57,449 (4.0) 9 Netherlands 46,409 59,589 (22.1) 10 Bangladesh 41,210 55,110 (25.2) 11",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      109.34,
+      282.5,
+      148.68,
+      298.61
+    ],
+    "text": "Others",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      256.61,
+      282.5,
+      303.41,
+      299.69
+    ],
+    "text": "623,250",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      364.63,
+      282.5,
+      505.66,
+      299.69
+    ],
+    "text": "656,946 (5.1)",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      68.06,
+      306.47,
+      505.66,
+      321.01
+    ],
+    "text": "Total 2,082,843 2,103,593 (1.0)",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0,
+      12.960000038146973
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      582.36,
+      6.69,
+      591.55,
+      19.0
+    ],
+    "text": "8",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      388.73,
+      429.54,
+      451.5,
+      440.68
+    ],
+    "text": "India, 27.3, %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.984000205993652
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      410.93,
+      532.77,
+      485.2,
+      555.39
+    ],
+    "text": "United Kingdom, 9.0,%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      402.26,
+      588.33,
+      466.69,
+      599.43
+    ],
+    "text": "China , 6.5, %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      370.9,
+      617.39,
+      445.29,
+      628.49
+    ],
+    "text": "Germany, 5.7,%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      117.07,
+      633.28,
+      373.5,
+      659.14
+    ],
+    "text": "Russia, 5.3, %Australia, 5.1,%France, 4.4, %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      96.53,
+      593.25,
+      165.8,
+      604.35
+    ],
+    "text": "United States,",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      117.19,
+      604.77,
+      142.6,
+      615.87
+    ],
+    "text": "2.6,%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      94.1,
+      552.47,
+      157.23,
+      563.57
+    ],
+    "text": "Netherlands,",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      108.86,
+      563.99,
+      134.27,
+      575.09
+    ],
+    "text": "2.2,%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      95.21,
+      499.6,
+      157.28,
+      510.7
+    ],
+    "text": "Bangladesh,",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      110.83,
+      511.12,
+      139.11,
+      522.22
+    ],
+    "text": "2.0, %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 10,
+    "bbox": [
+      125.26,
+      434.92,
+      194.01,
+      446.02
+    ],
+    "text": "Others, 29.9,%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      72.02,
+      54.77,
+      542.87,
+      104.71
+    ],
+    "text": "Tourist arrivals by purpose of visit November 2026",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      20.040000915527344,
+      21.959999084472656
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      22.44,
+      114.56,
+      560.92,
+      142.82
+    ],
+    "text": "The distribution of tourist arrivals by purpose of visit in November 2026 indicates that leisure",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      22.44,
+      144.32,
+      561.43,
+      217.34
+    ],
+    "text": "travel continued to be the main reason for visiting Sri Lanka. Out of the total 220,539 arrivals recorded during the month, 166,884 visitors (75.67%) travelled for pleasure and vacation, highlighting the country's strong appeal as a leisure tourism destination. Meetings, Incentives, Conferences and Exhibitions (MICE) accounted for the second-largest",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      22.44,
+      218.84,
+      561.09,
+      306.65
+    ],
+    "text": "category, with 22,004 visitors (9.98%). Visiting Friends and Relatives (VFR) ranked third, representing 16,021 arrivals (7.26%). These figures indicate that, in addition to leisure tourism, business-related events and visits to family and friends also contribute to international visitor arrivals. Other purposes, such as business travel represented 4,947 arrivals (2.24%). Health and",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      22.44,
+      308.15,
+      561.46,
+      366.29
+    ],
+    "text": "Ayurvedic tourism contributed 1,479 visitors (0.67%), followed by education (0.51%), religious tourism (0.37%) and sports (0.17%). Official visits accounted for a negligible share. Overall, the figures demonstrate that Sri Lanka's tourism demand remains predominantly",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      22.44,
+      367.79,
+      560.97,
+      455.59
+    ],
+    "text": "driven by leisure travel. At the same time, the contribution from MICE and VFR travel highlights opportunities to further diversify the country's tourism offering by developing business events, wellness and Ayurveda, educational, religious and sports tourism. Strengthening these segments could help attract a wider range of visitors and support the diversification of tourism products and experiences in Sri Lanka.",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      22.44,
+      465.13,
+      310.01,
+      478.51
+    ],
+    "text": "Chart 4: Purpose of visit, November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      582.48,
+      3.93,
+      591.67,
+      16.24
+    ],
+    "text": "9",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      397.15,
+      762.73,
+      485.89,
+      773.84
+    ],
+    "text": "Pleasure/ Vacation",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      431.62,
+      774.25,
+      451.51,
+      785.36
+    ],
+    "text": "76%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      91.54,
+      674.82,
+      116.65,
+      685.92
+    ],
+    "text": "MICE",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      94.18,
+      686.34,
+      114.07,
+      697.44
+    ],
+    "text": "10%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      73.73,
+      616.26,
+      148.58,
+      627.36
+    ],
+    "text": "Visiting friends",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      79.37,
+      627.78,
+      140.5,
+      638.88
+    ],
+    "text": "and relatives",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      102.67,
+      639.3,
+      117.04,
+      650.4
+    ],
+    "text": "7%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      79.68,
+      564.69,
+      140.2,
+      575.79
+    ],
+    "text": "Other or not",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      83.04,
+      576.21,
+      133.97,
+      587.31
+    ],
+    "text": "responded",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      101.4,
+      587.73,
+      115.77,
+      598.83
+    ],
+    "text": "3%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      128.33,
+      522.47,
+      172.64,
+      533.57
+    ],
+    "text": "Business",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      143.33,
+      533.99,
+      157.7,
+      545.09
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      196.1,
+      504.4,
+      250.16,
+      527.02
+    ],
+    "text": "Health / Ayuruvedic",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      215.93,
+      527.44,
+      230.3,
+      538.54
+    ],
+    "text": "1%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      278.16,
+      501.69,
+      326.3,
+      512.79
+    ],
+    "text": "Education",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      291.0,
+      510.69,
+      391.81,
+      524.31
+    ],
+    "text": "0.5%Religious",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      358.1,
+      522.21,
+      380.75,
+      533.31
+    ],
+    "text": "0.4%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      416.66,
+      596.58,
+      448.2,
+      607.68
+    ],
+    "text": "Sports",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      419.78,
+      608.1,
+      445.31,
+      619.2
+    ],
+    "text": "0.2 %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 11,
+    "bbox": [
+      386.26,
+      551.27,
+      425.47,
+      573.89
+    ],
+    "text": "Official0.0005%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      72.02,
+      54.37,
+      403.16,
+      70.03
+    ],
+    "text": "Chart 5: Purpose of visit vs main source markets",
+    "fonts": [
+      "Calibri",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0,
+      14.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      72.02,
+      405.95,
+      561.41,
+      778.18
+    ],
+    "text": "The distribution of tourist arrivals by purpose of visit across Sri Lanka's major source markets in November 2026 indicates that pleasure and vacation remained the dominant reason for travel across almost all markets. This was particularly evident among visitors from India (83.40%), Germany (81.36%), China (81.12%), France (80.46%) and Poland (78.09%). Russia (75.73%) and the United Kingdom (74.76%) also recorded a high proportion of leisure travellers. These figures reinforce Sri Lanka's position as a leisure-oriented destination, with its natural attractions, cultural heritage and diverse tourism experiences continuing to appeal to international visitors. However, the purpose of travel varied considerably across markets. MICE tourism accounted for a relatively significant share of arrivals from Russia (21.12%) and Poland (19.95%), followed by China (12.30%) and France (11.21%). This indicates the potential of these markets for further development of Sri Lanka's meetings, incentives, conferences and exhibitions segment. Visiting Friends and Relatives (VFR) was particularly prominent among visitors from Australia (28.80%), the United States (17.82%) and the United Kingdom (17.57%). This pattern may partly reflect the presence of Sri Lankan diaspora communities in these countries and their contribution to inbound travel. Business travel accounted for a relatively small share across most markets, although India (2.97%), China (2.70%) and the United States (2.61%) recorded comparatively higher proportions. Health and Ayurvedic tourism remained a niche segment, with Germany recording a notably higher share of 5.19%, compared with other major source markets. This suggests an opportunity to further explore Germany's potential for wellness and Ayurveda-related tourism. Education, religious and sports tourism accounted for relatively small proportions across the markets.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      575.88,
+      5.85,
+      591.19,
+      18.16
+    ],
+    "text": "10",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      66.94,
+      229.4,
+      432.08,
+      246.33
+    ],
+    "text": "83.4075.7374.7681.1281.3663.8680.4699.8878.09",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      453.48,
+      341.55,
+      471.07,
+      351.59
+    ],
+    "text": "0.02",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      70.54,
+      114.81,
+      86.16,
+      123.78
+    ],
+    "text": "6.89",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      112.68,
+      107.82,
+      132.74,
+      116.79
+    ],
+    "text": "21.12",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      155.88,
+      141.33,
+      171.5,
+      150.3
+    ],
+    "text": "3.90",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      199.63,
+      102.93,
+      218.83,
+      111.9
+    ],
+    "text": "12.\u2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      241.22,
+      122.82,
+      256.84,
+      131.79
+    ],
+    "text": "5.98",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      283.9,
+      169.72,
+      299.52,
+      178.69
+    ],
+    "text": "4.02",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      70.54,
+      99.64,
+      429.67,
+      125.82
+    ],
+    "text": "11.2119.954.69",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      113.21,
+      87.74,
+      128.83,
+      96.71
+    ],
+    "text": "0.67",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      153.6,
+      113.22,
+      173.66,
+      122.19
+    ],
+    "text": "17.57",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      198.55,
+      95.39,
+      214.17,
+      104.36
+    ],
+    "text": "1.67",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      241.22,
+      106.41,
+      256.84,
+      115.38
+    ],
+    "text": "5.42",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      281.62,
+      126.76,
+      301.68,
+      135.73
+    ],
+    "text": "28.80",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      326.54,
+      94.34,
+      342.23,
+      103.33
+    ],
+    "text": "5.96",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.064000129699707
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      366.94,
+      121.0,
+      387.0,
+      129.97
+    ],
+    "text": "17.82",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      283.9,
+      78.54,
+      427.51,
+      97.62
+    ],
+    "text": "0.841.220.650.30",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      452.28,
+      211.24,
+      472.34,
+      220.21
+    ],
+    "text": "99.98",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      241.22,
+      87.88,
+      256.84,
+      96.85
+    ],
+    "text": "5.19",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      8.039999961853027
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      36.26,
+      341.23,
+      49.31,
+      351.26
+    ],
+    "text": "0%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      31.27,
+      315.04,
+      49.23,
+      325.07
+    ],
+    "text": "10%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      31.27,
+      288.86,
+      49.23,
+      298.89
+    ],
+    "text": "20%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      31.27,
+      262.65,
+      49.26,
+      272.72
+    ],
+    "text": "30%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.02400016784668
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      31.27,
+      236.51,
+      49.23,
+      246.55
+    ],
+    "text": "40%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      31.27,
+      210.32,
+      49.23,
+      220.36
+    ],
+    "text": "50%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      31.27,
+      184.14,
+      49.23,
+      194.18
+    ],
+    "text": "60%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      31.27,
+      157.95,
+      49.23,
+      167.99
+    ],
+    "text": "70%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      31.27,
+      131.77,
+      49.23,
+      141.81
+    ],
+    "text": "80%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      31.27,
+      105.59,
+      49.23,
+      115.63
+    ],
+    "text": "90%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      26.26,
+      79.4,
+      49.24,
+      89.44
+    ],
+    "text": "100%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      492.67,
+      91.17,
+      572.63,
+      101.2
+    ],
+    "text": "Pleasure/ Vacation",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      492.67,
+      125.24,
+      515.12,
+      135.28
+    ],
+    "text": "MICE",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      492.67,
+      159.32,
+      576.12,
+      179.71
+    ],
+    "text": "Visiting friends andrelatives",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      492.67,
+      193.4,
+      532.68,
+      203.44
+    ],
+    "text": "Business",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      492.67,
+      227.44,
+      544.63,
+      247.87
+    ],
+    "text": "Other or notresponded",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0,
+      9.02400016784668
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      492.67,
+      261.55,
+      576.69,
+      271.58
+    ],
+    "text": "Health / Ayuruvedic",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      492.67,
+      295.62,
+      536.19,
+      305.66
+    ],
+    "text": "Education",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      492.67,
+      329.7,
+      533.15,
+      339.74
+    ],
+    "text": "Religious",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 12,
+    "bbox": [
+      492.67,
+      363.79,
+      521.2,
+      373.82
+    ],
+    "text": "Sports",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 13,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 13,
+    "bbox": [
+      72.02,
+      54.42,
+      561.33,
+      192.02
+    ],
+    "text": "Overall, the findings highlight differences in travel motivations across Sri Lanka's major source markets. While leisure tourism remains the primary driver of arrivals, the relatively high shares of MICE and VFR travel in selected markets, together with the potential for wellness tourism, present opportunities to diversify Sri Lanka's tourism offering. Understanding these market-specific travel patterns can help guide more targeted promotional strategies and the development of tourism products that respond to the interests and expectations of different visitor segments.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 13,
+    "bbox": [
+      577.32,
+      5.01,
+      592.63,
+      17.32
+    ],
+    "text": "11",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 14,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 14,
+    "bbox": [
+      61.1,
+      66.3,
+      550.23,
+      83.97
+    ],
+    "text": "Sri Lanka\u2019s Tourism Landscape: Mapping the Distribution of Tourism",
+    "fonts": [
+      "TimesNewRomanPS-BoldMT"
+    ],
+    "sizes": [
+      15.960000038146973
+    ]
+  },
+  {
+    "page_number": 14,
+    "bbox": [
+      127.82,
+      84.68,
+      483.85,
+      102.35
+    ],
+    "text": "Activities and Registered Accommodation Capacity",
+    "fonts": [
+      "TimesNewRomanPS-BoldMT"
+    ],
+    "sizes": [
+      15.960000038146973
+    ]
+  },
+  {
+    "page_number": 14,
+    "bbox": [
+      38.76,
+      116.84,
+      572.36,
+      213.02
+    ],
+    "text": "Sri Lanka possesses a diverse range of tourism resources distributed across the island, encompassing coastal attractions, cultural and historical heritage, wildlife, nature-based experiences, scenic landscapes and emerging tourism destinations. While tourism activities are spread across different geographical regions, the distribution of registered accommodation establishments indicates a notable concentration of formal accommodation capacity in certain provinces. Examining the geographical relationship between tourism activities and registered accommodation capacity provides useful insights into regional tourism development and potential investment opportunities.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 14,
+    "bbox": [
+      38.76,
+      227.48,
+      572.22,
+      309.89
+    ],
+    "text": "According to the geographical distribution of accommodation rooms registered with the Sri Lanka Tourism Development Authority (SLTDA), the Western Province records the highest number, with 21,000 rooms, followed by the Southern Province with 15,618 rooms. Together, these two provinces account for approximately 60.6% of the total 60,393 registered accommodation rooms represented in the provincial distribution. The Central Province also has a considerable accommodation capacity, with 10,329 registered rooms, reflecting its importance as a tourism region.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 14,
+    "bbox": [
+      38.76,
+      324.35,
+      572.3,
+      379.13
+    ],
+    "text": "In comparison, the Sabaragamuwa Province records 1,558 registered rooms, followed by the Uva Province with 3,322 rooms and the Eastern Province with 2,508 rooms. The North Central and North Western Provinces account for 2,539 and 2,307 rooms, respectively, while the Northern Province records the lowest number, with 1,212 registered rooms.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 14,
+    "bbox": [
+      38.76,
+      393.47,
+      572.35,
+      489.67
+    ],
+    "text": "It is important to note that these figures represent only accommodation establishments registered with the SLTDA and do not capture the entire accommodation supply available in the country. Sri Lanka also has a considerable number of unregistered accommodation establishments operating in different tourism destinations, which are not reflected in the above distribution. Therefore, the actual accommodation capacity across provinces may differ from the figures presented, and the registered accommodation statistics should not be interpreted as a complete representation of the country's accommodation infrastructure.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 14,
+    "bbox": [
+      61.82,
+      22.02,
+      318.65,
+      35.4
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 14,
+    "bbox": [
+      576.12,
+      6.69,
+      591.43,
+      19.0
+    ],
+    "text": "12",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 14,
+    "bbox": [
+      75.02,
+      805.05,
+      490.49,
+      820.84
+    ],
+    "text": "Concentration of tourism activities Concentration of registered accommodation",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 15,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 15,
+    "bbox": [
+      44.16,
+      75.95,
+      567.32,
+      163.7
+    ],
+    "text": "The tourism activity concentration map further illustrates the geographical spread of tourism-related activities across the island. While relatively high concentrations are visible in the Western and Southern regions, notable clusters are also evident in the Central, Northern, Eastern, North Central and other parts of the country. This demonstrates that Sri Lanka's tourism potential extends beyond its established tourism centres, with a wide range of attractions and experiences distributed across different regions.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 15,
+    "bbox": [
+      44.16,
+      178.04,
+      567.09,
+      260.42
+    ],
+    "text": "A comparison of the two maps highlights the importance of examining the relationship between the geographical concentration of tourism activities and the distribution of registered accommodation capacity. Certain regions demonstrate notable tourism activity concentrations but comparatively lower levels of registered accommodation facilities. However, the presence of unregistered establishments should also be taken into consideration before drawing conclusions regarding actual accommodation shortages or regional capacity gaps.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 15,
+    "bbox": [
+      44.16,
+      274.91,
+      567.05,
+      357.53
+    ],
+    "text": "From a tourism planning and investment perspective, these findings highlight the need to strengthen the geographical coverage of registered accommodation establishments while encouraging existing unregistered operators to enter the formal tourism sector. Formalisation and registration would improve the availability of reliable sector information, strengthen quality standards, support regulatory oversight and provide a more comprehensive understanding of accommodation capacity across the country.",
+    "fonts": [
+      "Calibri",
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 15,
+    "bbox": [
+      44.16,
+      371.75,
+      567.06,
+      467.95
+    ],
+    "text": "Moving forward, tourism development strategies should consider the combined distribution of attractions, registered and unregistered accommodation facilities, accessibility and supporting infrastructure. A more geographically balanced approach to tourism investment, together with improved registration and data collection, would enable Sri Lanka to maximise the potential of its diverse tourism resources, encourage visitors to explore destinations beyond established tourism hotspots, extend their length of stay and distribute the economic benefits of tourism more widely across the country.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 15,
+    "bbox": [
+      56.78,
+      21.9,
+      316.97,
+      35.28
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 15,
+    "bbox": [
+      577.68,
+      5.13,
+      592.99,
+      17.44
+    ],
+    "text": "13",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      -0.0,
+      306.17,
+      3.7,
+      307.13
+    ],
+    "text": "47987.3",
+    "fonts": [
+      "Calibri"
+    ],
+    "sizes": [
+      0.9599999785423279
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      72.02,
+      54.63,
+      521.62,
+      74.7
+    ],
+    "text": "International tourist arrivals by country of residence",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0,
+      18.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      94.34,
+      108.2,
+      269.79,
+      121.58
+    ],
+    "text": "November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      306.31,
+      118.52,
+      352.45,
+      145.7
+    ],
+    "text": "Tourist arrivals",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      314.35,
+      146.12,
+      344.33,
+      173.3
+    ],
+    "text": "Nov 2025",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      363.79,
+      108.2,
+      415.82,
+      135.38
+    ],
+    "text": "% change",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      365.83,
+      135.8,
+      407.24,
+      162.98
+    ],
+    "text": "Nov (26/25)",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      421.54,
+      108.2,
+      474.26,
+      149.18
+    ],
+    "text": "Total tourist arrivals",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      428.38,
+      149.6,
+      461.0,
+      162.98
+    ],
+    "text": "up to",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      429.7,
+      163.4,
+      459.68,
+      190.58
+    ],
+    "text": "Nov 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      481.18,
+      108.2,
+      534.63,
+      149.18
+    ],
+    "text": "Total tourist arrivals",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      487.9,
+      149.6,
+      533.98,
+      162.98
+    ],
+    "text": "up to",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      489.22,
+      163.4,
+      519.22,
+      190.58
+    ],
+    "text": "Nov 2025",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      537.72,
+      108.2,
+      586.38,
+      135.38
+    ],
+    "text": "% change",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      544.08,
+      135.8,
+      586.78,
+      149.18
+    ],
+    "text": "up to",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      539.64,
+      149.6,
+      581.02,
+      176.78
+    ],
+    "text": "Nov (26/25)",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      97.22,
+      128.12,
+      268.83,
+      141.5
+    ],
+    "text": "Tourist arrivals",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      97.22,
+      148.04,
+      191.91,
+      175.22
+    ],
+    "text": "By Air",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      211.01,
+      148.04,
+      235.71,
+      189.02
+    ],
+    "text": "By Sea",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      258.65,
+      148.04,
+      290.69,
+      175.22
+    ],
+    "text": "Total",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      192.11,
+      583.06,
+      207.02
+    ],
+    "text": "AMERICAS 8,871 513 9,384 9,455 (0.8) 101,601 106,506 (4.6)",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      214.64,
+      583.06,
+      228.02
+    ],
+    "text": "North America 8,269 503 8,772 8,764 0.1 95,886 100,675 (4.8)",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      235.79,
+      582.79,
+      248.1
+    ],
+    "text": "Canada 2,885 21 2,906 3,327 (12.7) 39,523 42,195 (6.3)",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      255.5,
+      582.79,
+      267.81
+    ],
+    "text": "Mexico 120 4 124 153 (19.0) 1,186 1,031 15.0",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      275.3,
+      582.79,
+      335.21
+    ],
+    "text": "United States 5,264 478 5,742 5,284 8.7 55,177 57,449 (4.0) Caribbean & Central America",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      177.89,
+      301.19,
+      583.06,
+      318.05
+    ],
+    "text": "92 05 97 117 (17.1) 1,066 997 6.9",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      335.78,
+      582.79,
+      351.81
+    ],
+    "text": "Costa Rica 05 3 08 07 14.3 96 101 (5.0)",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      355.58,
+      582.79,
+      380.13
+    ],
+    "text": "Jamaica 01 0 01 03 (66.7) 69 44 56.8",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      387.5,
+      582.79,
+      399.81
+    ],
+    "text": "Others 86 2 88 107 (17.8) 901 852 5.8",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      407.39,
+      583.06,
+      420.77
+    ],
+    "text": "South America 510 05 515 574 (10.3) 4,649 4,834 (3.8)",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      428.77,
+      582.79,
+      442.15
+    ],
+    "text": "Argentina 79 0 79 110 (28.2) 942 884 6.6",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      450.25,
+      582.79,
+      463.63
+    ],
+    "text": "Brazil 208 0 208 257 (19.1) 1,625 1,847 (12.0)",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      471.73,
+      582.79,
+      485.11
+    ],
+    "text": "Chile 50 1 51 70 (27.1) 550 613 (10.3)",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      493.93,
+      582.79,
+      507.31
+    ],
+    "text": "Colombia 78 3 81 73 11.0 763 661 15.4",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      515.32,
+      582.79,
+      528.79
+    ],
+    "text": "Others 95 1 96 64 50.0 769 829 (7.2)",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      535.48,
+      583.06,
+      551.47
+    ],
+    "text": "AFRICA 1,756 02 1,758 1,405 25.1 15,479 14,808 4.5",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      558.01,
+      583.06,
+      571.39
+    ],
+    "text": "North Africa 409 0 409 383 6.8 3,464 3,369 2.8",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      580.12,
+      582.79,
+      593.59
+    ],
+    "text": "Morocco 104 0 104 91 14.3 992 1,021 (2.8)",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      601.6,
+      582.79,
+      615.07
+    ],
+    "text": "Sudan 145 0 145 172 (15.7) 1,273 1,183 7.6",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      623.83,
+      582.79,
+      637.3
+    ],
+    "text": "Others 160 0 160 120 33.3 1,199 1,165 2.9",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      646.12,
+      132.32,
+      673.3
+    ],
+    "text": "Sub-Saharan Africa",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      161.18,
+      649.6,
+      583.06,
+      662.98
+    ],
+    "text": "1,347 02 1,349 1,022 32.0 12,015 11,439 5.0",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      674.11,
+      582.79,
+      687.58
+    ],
+    "text": "Kenya 169 0 169 61 177.0 1,052 1,052 -",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      695.35,
+      582.79,
+      708.82
+    ],
+    "text": "Mauritius 129 1 130 180 (27.8) 939 828 13.4",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      716.71,
+      582.79,
+      730.18
+    ],
+    "text": "Nigeria 42 0 42 10 320.0 168 155 8.4",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      738.18,
+      582.79,
+      751.66
+    ],
+    "text": "South Africa 353 1 354 396 (10.6) 4,129 4,460 (7.4)",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      54.86,
+      759.66,
+      582.79,
+      773.14
+    ],
+    "text": "Others 654 0 654 375 74.4 5,727 4,944 15.8",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      577.92,
+      5.73,
+      593.23,
+      18.04
+    ],
+    "text": "14",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 16,
+    "bbox": [
+      67.46,
+      23.25,
+      305.9,
+      35.56
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      145.1,
+      54.66,
+      267.15,
+      81.84
+    ],
+    "text": "November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      296.47,
+      54.33,
+      340.62,
+      86.54
+    ],
+    "text": "Tourist",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      297.79,
+      86.96,
+      343.85,
+      100.34
+    ],
+    "text": "arrivals",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      303.55,
+      100.76,
+      333.53,
+      127.94
+    ],
+    "text": "Nov 2025",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      356.35,
+      54.33,
+      411.72,
+      91.1
+    ],
+    "text": "% change",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      359.83,
+      91.52,
+      401.24,
+      118.7
+    ],
+    "text": "Nov (26/25)",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      423.58,
+      54.66,
+      479.67,
+      95.66
+    ],
+    "text": "Total tourist arrivals",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      430.3,
+      96.08,
+      462.92,
+      109.46
+    ],
+    "text": "up to",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      429.34,
+      109.88,
+      459.32,
+      137.06
+    ],
+    "text": "Nov 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      487.78,
+      54.66,
+      543.87,
+      95.66
+    ],
+    "text": "Total tourist arrivals",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      494.5,
+      96.08,
+      540.58,
+      109.46
+    ],
+    "text": "up to",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      495.84,
+      109.88,
+      525.82,
+      137.06
+    ],
+    "text": "Nov 2025",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      542.16,
+      54.66,
+      590.95,
+      81.84
+    ],
+    "text": "% change",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      550.8,
+      82.28,
+      590.14,
+      95.66
+    ],
+    "text": "up to",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      90.5,
+      95.36,
+      585.58,
+      123.26
+    ],
+    "text": "Nov (26/25)",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      85.7,
+      94.91,
+      259.47,
+      137.78
+    ],
+    "text": "Tourist arrivals",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      145.1,
+      124.07,
+      183.87,
+      143.54
+    ],
+    "text": "By Air",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      202.25,
+      129.08,
+      226.95,
+      156.26
+    ],
+    "text": "By Sea",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      240.17,
+      124.07,
+      272.19,
+      142.46
+    ],
+    "text": "Total",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      48.72,
+      158.12,
+      347.33,
+      185.3
+    ],
+    "text": "ASIA & PACIFIC 112,182 1,679 113,861 90,931",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      384.1,
+      162.95,
+      410.84,
+      178.46
+    ],
+    "text": "25.2",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      418.3,
+      162.95,
+      475.04,
+      178.46
+    ],
+    "text": "1,056,483",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      492.46,
+      162.95,
+      539.26,
+      178.46
+    ],
+    "text": "932,558",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      560.88,
+      162.11,
+      587.62,
+      177.5
+    ],
+    "text": "13.3",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      45.6,
+      187.28,
+      587.62,
+      286.61
+    ],
+    "text": "North East Asia 16,140 09 16,149 12,992 24.3 185,089 166,458 11.2 China 12,537 8 12,545 9,217 36.1 136,285 121,671 12.0 Japan 2,609 1 2,610 2,704 (3.5) 38,876 33,756 15.2 South Korea 977 0 977 1,042 (6.2) 9,717 10,825 (10.2) Others 17 0 17 29 (41.4) 211 206 2.4 South East Asia 7,113 05 7,118 6,208 14.7 71,640 60,535 18.3",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      49.32,
+      288.59,
+      587.62,
+      406.73
+    ],
+    "text": "Cambodia 194 0 194 59 228.8 1,434 1,121 27.9 Indonesia 898 0 898 616 45.8 7,586 4,599 64.9 Malaysia 2,312 1 2,313 2,155 7.3 22,195 21,436 3.5 Myanmar 260 0 260 380 (31.6) 4,701 2,410 95.1 Philippines 496 2 498 580 (14.1) 6,344 6,269 1.2 Singapore 1,428 2 1,430 1,277 12.0 13,298 13,105 1.5 Thailand 1,014 0 1,014 831 22.0 8,522 7,812 9.1 Vietnam 454 0 454 292 55.5 7,014 3,462 102.6",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      49.32,
+      408.59,
+      587.62,
+      601.27
+    ],
+    "text": "Others 57 0 57 18 216.7 546 321 70.1 Oceania 11,285 0 11,285 10,544 7.0 118,834 106,687 11.4 Australia 10,119 0 10,119 9,384 7.8 105,617 94,667 11.6 New Zealand 1,101 0 1,101 1,126 (2.2) 12,687 11,606 9.3 Others 65 0 65 34 91.2 530 414 28.0 South Asia 77,644 1,665 79,309 61,187 29.6 680,920 598,878 13.7 Afghanistan 12 0 12 03 300.0 95 72 31.9 Bangladesh 3,630 0 3,630 4,151 (12.6) 41,210 55,110 (25.2) Bhutan 50 0 50 58 (13.8) 585 596 (1.8) India 66,434 1,662 68,096 51,391 32.5 567,721 474,796 19.6 Iran 138 0 138 1,051 (86.9) 1,866 9,143 (79.6) Maldives 4,042 1 4,043 2,357 71.5 38,205 33,278 14.8 Nepal 587 2 589 455 29.5 6,922 5,182 33.6",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      45.6,
+      603.13,
+      587.62,
+      659.06
+    ],
+    "text": "Pakistan 2,751 0 2,751 1,721 59.8 24,316 20,701 17.5 EUROPE 93,452 26 93,478 108,100 (13.5 ) 880,298 1,020,091 (13.7) Northern Europe 19,543 12 19,555 22,044 (11.3) 237,059 243,036 (2.5)",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      49.32,
+      661.12,
+      587.62,
+      751.09
+    ],
+    "text": "Denmark 1,179 0 1,179 1,146 2.9 15,380 15,430 (0.3) Finland 551 1 552 704 (21.6) 4,065 4,249 (4.3) Norway 898 0 898 968 (7.2) 9,614 11,284 (14.8) Sweden 1,191 0 1,191 1,283 (7.2) 10,378 10,670 (2.7) United Kingdom 14,902 8 14,910 16,915 (11.9) 188,039 191,742 (1.9) Others 822 3 825 1,028 (19.7) 9,583 9,661 (0.8)",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      54.86,
+      20.73,
+      290.3,
+      33.04
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 17,
+    "bbox": [
+      571.32,
+      4.89,
+      593.71,
+      19.6
+    ],
+    "text": "15",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      178.85,
+      71.13,
+      263.28,
+      83.44
+    ],
+    "text": "November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      306.67,
+      62.49,
+      348.98,
+      95.7
+    ],
+    "text": "Tourist arrivals",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      311.83,
+      96.11,
+      339.74,
+      121.02
+    ],
+    "text": "Nov 2025",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      359.11,
+      50.13,
+      403.78,
+      87.66
+    ],
+    "text": "% change",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      360.91,
+      88.07,
+      398.81,
+      112.98
+    ],
+    "text": "Nov (26/25)",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      415.42,
+      49.77,
+      467.31,
+      94.62
+    ],
+    "text": "Total tourist arrivals",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      421.66,
+      94.91,
+      451.61,
+      107.22
+    ],
+    "text": "up to",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      420.58,
+      107.63,
+      448.13,
+      132.54
+    ],
+    "text": "Nov 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      481.78,
+      49.77,
+      536.89,
+      93.42
+    ],
+    "text": "Total tourist arrivals",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      488.02,
+      93.83,
+      530.23,
+      106.14
+    ],
+    "text": "up to",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      486.94,
+      106.43,
+      514.51,
+      131.46
+    ],
+    "text": "Nov 2025",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      539.04,
+      49.77,
+      586.75,
+      83.08
+    ],
+    "text": "% change",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      547.2,
+      83.39,
+      586.39,
+      95.7
+    ],
+    "text": "up to",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      95.42,
+      96.11,
+      579.1,
+      135.14
+    ],
+    "text": "Nov (26/25) Tourist arrivals By Air By Sea Total",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      50.04,
+      139.52,
+      578.71,
+      259.98
+    ],
+    "text": "Western Europe 28,519 07 28,526 33,584 (15.1) 315,876 358,706 (11.9) Austria 1,431 0 1,431 1,766 (19.0) 13,595 15,568 (12.7) Belgium 1,343 0 1,343 1,572 (14.6) 17,298 19,503 (11.3) France 7,707 0 7,707 8,459 (8.9) 91,609 101,771 (10.0) Germany 12,476 4 12,480 14,518 (14.0) 117,785 131,259 (10.3) Netherlands 3,007 2 3,009 3,938 (23.6) 46,409 59,589 (22.1) Switzerland 2,504 1 2,505 3,232 (22.5) 28,402 30,143 (5.8) Others 51 0 51 99 (48.5) 778 873 (10.9) Central/Eastern",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      55.22,
+      250.91,
+      578.11,
+      272.73
+    ],
+    "text": "Europe 34,649 02 34,651 39,850 (13.0) 209,539 281,881 (25.7)",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      54.38,
+      273.74,
+      578.71,
+      455.87
+    ],
+    "text": "Belarus 1,466 0 1,466 1,820 (19.5) 8,124 8,497 (4.4) Czech Republic 1,668 0 1,668 2,014 (17.2) 14,110 16,367 (13.8) Estonia 268 0 268 432 (38.0) 2,706 3,445 (21.5) Hungary 570 0 570 529 7.8 4,824 5,455 (11.6) Kazakhstan 1,689 0 1,689 298 466.8 6,269 8,510 (26.3) Lithuania 559 0 559 507 10.3 3,910 5,845 (33.1) Poland 4,276 0 4,276 5,331 (19.8) 32,397 43,119 (24.9) Romania 523 0 523 451 16.0 4,158 5,036 (17.4) Russia 19,999 1 20,000 24,953 (19.8) 109,741 158,593 (30.8) Slovakia 659 0 659 830 (20.6) 5,148 6,346 (18.9) Ukraine 666 1 667 895 (25.5) 6,446 7,515 (14.2) Others 2,306 0 2,306 1,790 28.8 11,706 13,153 (11.0)",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      149.54,
+      464.56,
+      291.14,
+      476.87
+    ],
+    "text": "10,741 05 10,746",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      395.98,
+      463.48,
+      397.09,
+      464.55
+    ],
+    "text": ".9",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      396.82,
+      458.92,
+      533.83,
+      479.03
+    ],
+    "text": "136,468",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      55.22,
+      499.72,
+      575.59,
+      760.21
+    ],
+    "text": "Greece 401 1 402 509 (21.0) 3,610 3,813 (5.3) Italy 2,780 1 2,781 3,005 (7.5) 35,993 43,948 (18.1) Portugal 981 1 982 1,021 (3.8) 5,694 7,281 (21.8) Spain 3,643 0 3,643 4,666 (21.9) 33,921 42,794 (20.7) Turkey 617 0 617 766 (19.5) 7,910 7,434 6.4 Israel 1,481 0 1,481 1,594 (7.1) 23,222 21,076 10.2 Others 838 2 840 1,061 (20.8) 7,474 10,122 (26.2) MIDDLE EAST 2,057 01 2,058 3,015 (31.7) 28,982 29,630 (2.2) Bahrain 114 0 114 105 8.6 1,484 1,229 20.7 Egypt 351 0 351 450 (22.0) 3,227 3,877 (16.8) Iraq 150 0 150 101 48.5 1,684 1,560 7.9 Jordan 225 1 226 351 (35.6) 2,168 2,704 (19.8) Kuwait 93 0 93 99 (6.1) 1,405 1,739 (19.2) Lebanon 241 0 241 333 (27.6) 2,485 3,085 (19.4) Oman 265 0 265 170 55.9 4,101 2,473 65.8 Qatar 22 0 22 36 (38.9) 743 807 (7.9) Saudi Arabia 325 0 325 825 (60.6) 4,969 5,785 (14.1) United Arab Emirates",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      164.69,
+      738.42,
+      532.27,
+      753.85
+    ],
+    "text": "196 0 196 430 (54.4) 5,598 5,257",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      550.56,
+      739.03,
+      568.87,
+      753.37
+    ],
+    "text": "6.5",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      50.76,
+      762.06,
+      572.59,
+      788.53
+    ],
+    "text": "Others 75 0 75 115 (34.8) 1,118 1,114 0.4 TOTAL 218,318 2,221 220,539 212,906 3.6 2,082,843 2,103,593 (1.0)",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      69.86,
+      20.49,
+      312.02,
+      32.8
+    ],
+    "text": "Monthly Tourist Arrivals Report November - 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      579.12,
+      5.85,
+      594.43,
+      18.16
+    ],
+    "text": "16",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      55.46,
+      450.88,
+      581.35,
+      490.31
+    ],
+    "text": "(13.7) Southern/ Mediterranean Europe",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 18,
+    "bbox": [
+      316.27,
+      464.32,
+      460.97,
+      478.07
+    ],
+    "text": "117,824 12,622 (14.9)",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 19,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 19,
+    "bbox": [
+      72.02,
+      54.63,
+      537.2,
+      74.7
+    ],
+    "text": "Main last departure airports and airlines to Sri Lanka,",
+    "fonts": [
+      "Arial-BoldMT",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      18.0
+    ]
+  },
+  {
+    "page_number": 19,
+    "bbox": [
+      72.02,
+      85.73,
+      210.13,
+      105.8
+    ],
+    "text": "November 2026",
+    "fonts": [
+      "Arial-BoldMT"
+    ],
+    "sizes": [
+      18.0
+    ]
+  },
+  {
+    "page_number": 19,
+    "bbox": [
+      72.02,
+      116.48,
+      561.44,
+      599.11
+    ],
+    "text": "The distribution of tourist arrivals by main last departure port during November highlights the importance of regional air connectivity and major international transit hubs in facilitating travel to Sri Lanka. Chennai recorded the highest number of arrivals, with 16,687 passengers (7.57%), followed by Dubai with 15,974 arrivals (7.24%), Mumbai (7.1%) and Doha (7.06%). The prominence of Indian departure ports, particularly Chennai, Mumbai, Delhi, Bangalore and Hyderabad, reflects the strong air connectivity between Sri Lanka and India, supported by geographical proximity and frequent flight services. Together, these five Indian airports accounted for 29.42% of total arrivals, reinforcing India's importance as a major source of tourist traffic. Gulf departure ports also featured prominently among the leading gateways, with Dubai, Doha, Abu Dhabi and Sharjah collectively accounting for 22.52% of arrivals. Their considerable contribution highlights the importance of Middle Eastern aviation networks in connecting Sri Lanka with several international markets, particularly through connecting flight services. Istanbul, London and Moscow also represented notable departure points, while Kuala Lumpur, Singapore, Male, Hong Kong, Shanghai and Bangkok reflected the contribution of other Asian departure points. Collectively, these Asian airports accounted for approximately 48% of total arrivals, demonstrating the importance of regional air connectivity in facilitating travel to Sri Lanka. Furthermore, 18.73% of total arrivals were recorded under other departure ports outside the individually identified major gateways. This indicates that arrivals were distributed across a wider range of international departure points rather than being concentrated exclusively among the leading airports. The presence of departure points across different geographical regions reflects the extensive international air connections serving Sri Lanka. Overall, the findings demonstrate the importance of both regional departure gateways and international transit hubs in supporting tourist arrivals to Sri Lanka. The substantial contributions from Indian and Gulf airports, alongside other Asian and international departure points, highlight the diverse geographical reach of Sri Lanka's air connectivity.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 19,
+    "bbox": [
+      575.28,
+      -9.27,
+      590.59,
+      18.16
+    ],
+    "text": "1 17",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      72.02,
+      54.42,
+      449.0,
+      81.6
+    ],
+    "text": "Chart 6. Main last departure airports to Sri Lanka, November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      72.02,
+      404.87,
+      366.89,
+      418.25
+    ],
+    "text": "Chart 7. Main airlines to Sri Lanka, November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      578.76,
+      4.65,
+      594.07,
+      16.96
+    ],
+    "text": "18",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      435.46,
+      775.14,
+      450.77,
+      787.45
+    ],
+    "text": "20",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      245.76,
+      74.84,
+      301.73,
+      84.88
+    ],
+    "text": "Chennai 7 %",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      352.44,
+      93.83,
+      377.5,
+      103.87
+    ],
+    "text": "Dubai",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      358.68,
+      104.27,
+      371.72,
+      114.31
+    ],
+    "text": "7%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      390.74,
+      167.06,
+      425.0,
+      177.09
+    ],
+    "text": "Mumbai",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      401.57,
+      177.49,
+      414.61,
+      187.53
+    ],
+    "text": "7%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      405.14,
+      225.85,
+      427.64,
+      235.89
+    ],
+    "text": "Doha",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      408.86,
+      236.27,
+      421.92,
+      246.34
+    ],
+    "text": "7%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.02400016784668
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      405.67,
+      286.45,
+      427.72,
+      296.52
+    ],
+    "text": "Delhi",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.02400016784668
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      409.15,
+      296.94,
+      422.19,
+      306.98
+    ],
+    "text": "7%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      377.11,
+      346.57,
+      422.16,
+      356.61
+    ],
+    "text": "Abu Dhabi",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      393.31,
+      357.01,
+      406.35,
+      367.05
+    ],
+    "text": "6%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      318.96,
+      371.46,
+      363.07,
+      381.5
+    ],
+    "text": "Bangalore",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      265.78,
+      379.51,
+      347.72,
+      391.94
+    ],
+    "text": "5%Istanbul",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      213.29,
+      381.38,
+      289.86,
+      399.98
+    ],
+    "text": "5%London",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      141.72,
+      379.51,
+      236.53,
+      401.85
+    ],
+    "text": "4%Kuala Lampur",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      165.48,
+      389.95,
+      178.52,
+      399.98
+    ],
+    "text": "4%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      98.78,
+      363.3,
+      134.41,
+      373.34
+    ],
+    "text": "Moscow",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      110.42,
+      373.72,
+      123.48,
+      383.79
+    ],
+    "text": "3%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.02400016784668
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      75.84,
+      328.55,
+      121.99,
+      338.59
+    ],
+    "text": "Hyderabad",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      92.64,
+      338.99,
+      105.68,
+      349.03
+    ],
+    "text": "3%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      69.67,
+      298.26,
+      113.79,
+      308.3
+    ],
+    "text": "Singapore",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      85.42,
+      308.7,
+      98.46,
+      318.74
+    ],
+    "text": "3%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      67.99,
+      272.56,
+      88.08,
+      282.59
+    ],
+    "text": "Male",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      71.71,
+      282.99,
+      84.75,
+      293.03
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      53.76,
+      240.2,
+      81.38,
+      250.24
+    ],
+    "text": "Sharja",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      61.22,
+      250.64,
+      74.26,
+      260.68
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      46.9,
+      211.99,
+      95.33,
+      222.02
+    ],
+    "text": "Hong Kong",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      64.78,
+      222.43,
+      77.82,
+      232.46
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      53.45,
+      186.47,
+      94.08,
+      196.51
+    ],
+    "text": "Shanghai",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      67.49,
+      196.91,
+      80.53,
+      206.95
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      58.37,
+      158.63,
+      104.17,
+      168.67
+    ],
+    "text": "Melbourne",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      74.95,
+      169.07,
+      87.99,
+      179.11
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      66.48,
+      129.51,
+      104.56,
+      139.55
+    ],
+    "text": "Bangkok",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      79.2,
+      139.95,
+      92.26,
+      149.99
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      85.82,
+      102.51,
+      113.39,
+      112.55
+    ],
+    "text": "Zurich",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      93.26,
+      112.93,
+      106.33,
+      123.0
+    ],
+    "text": "1%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.02400016784668
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      130.61,
+      80.72,
+      152.65,
+      90.76
+    ],
+    "text": "Paris",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      135.29,
+      91.17,
+      148.33,
+      101.2
+    ],
+    "text": "1%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      181.87,
+      73.43,
+      205.88,
+      83.47
+    ],
+    "text": "Other",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      184.99,
+      83.87,
+      203.07,
+      93.91
+    ],
+    "text": "19%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.0
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      372.07,
+      478.23,
+      462.1,
+      489.37
+    ],
+    "text": "Sri Lankan Airlines",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.984000205993652
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      407.11,
+      489.81,
+      427.0,
+      500.91
+    ],
+    "text": "24%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      445.08,
+      644.73,
+      476.7,
+      655.83
+    ],
+    "text": "IndiGo",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      450.96,
+      656.25,
+      470.85,
+      667.35
+    ],
+    "text": "15%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      396.67,
+      714.18,
+      463.37,
+      725.28
+    ],
+    "text": "Qatar Airways",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      422.83,
+      725.7,
+      437.2,
+      736.8
+    ],
+    "text": "7%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      346.32,
+      758.1,
+      417.45,
+      769.2
+    ],
+    "text": "Etihad Airways",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      280.8,
+      763.4,
+      389.13,
+      780.72
+    ],
+    "text": "6%Emirates",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      220.34,
+      763.62,
+      308.97,
+      786.03
+    ],
+    "text": "6%Air India",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      233.18,
+      775.14,
+      247.55,
+      786.24
+    ],
+    "text": "5%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      126.7,
+      757.95,
+      196.16,
+      769.06
+    ],
+    "text": "Turkish Airline",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      154.3,
+      769.47,
+      168.67,
+      780.58
+    ],
+    "text": "5%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      79.63,
+      736.74,
+      118.05,
+      747.84
+    ],
+    "text": "Azur Air",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      91.63,
+      748.26,
+      106.01,
+      759.36
+    ],
+    "text": "4%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      74.66,
+      702.58,
+      119.65,
+      713.72
+    ],
+    "text": "Fly Dubai",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.984000205993652
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      90.02,
+      714.16,
+      104.4,
+      725.26
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      63.53,
+      650.74,
+      133.36,
+      661.88
+    ],
+    "text": "China Eastern",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.984000205993652
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      79.01,
+      662.32,
+      115.15,
+      673.42
+    ],
+    "text": "Airlines",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      89.95,
+      673.84,
+      104.33,
+      684.94
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      63.72,
+      617.77,
+      101.55,
+      628.87
+    ],
+    "text": "Aeroflot",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      75.48,
+      629.29,
+      89.85,
+      640.39
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      63.77,
+      585.42,
+      111.06,
+      596.52
+    ],
+    "text": "Air Arabia",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      80.21,
+      596.94,
+      94.58,
+      608.04
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      63.62,
+      557.13,
+      131.75,
+      568.23
+    ],
+    "text": "Cathey Pacific",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      90.5,
+      568.65,
+      104.88,
+      579.75
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      63.7,
+      524.49,
+      101.06,
+      535.59
+    ],
+    "text": "Air Asia",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      75.22,
+      536.01,
+      89.59,
+      547.11
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      63.7,
+      488.39,
+      97.67,
+      499.49
+    ],
+    "text": "Fits Air",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      73.54,
+      499.91,
+      87.91,
+      511.01
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      63.77,
+      453.01,
+      151.61,
+      464.11
+    ],
+    "text": "Singapore Airlines",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      100.51,
+      464.53,
+      114.88,
+      475.63
+    ],
+    "text": "2%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      132.41,
+      423.34,
+      203.35,
+      434.48
+    ],
+    "text": "British airways",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.984000205993652
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      160.73,
+      428.39,
+      267.43,
+      446.02
+    ],
+    "text": "1%Edelwiss",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      238.78,
+      432.4,
+      333.36,
+      451.01
+    ],
+    "text": "1%Others",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 20,
+    "bbox": [
+      307.34,
+      443.92,
+      327.23,
+      455.02
+    ],
+    "text": "10%",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973
+    ]
+  },
+  {
+    "page_number": 21,
+    "bbox": [
+      67.46,
+      18.45,
+      302.9,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 21,
+    "bbox": [
+      72.02,
+      77.36,
+      561.33,
+      165.14
+    ],
+    "text": "The distribution of tourist arrivals by airline in November highlights the significant contribution of Sri Lankan, Indian and Gulf-based carriers to international air connectivity. Sri Lankan Airlines recorded the highest number of arrivals, carrying 53,282 visitors and accounting for 24.16% of total arrivals. Together with Fits Air, the two Sri Lankan carriers accounted for 25.9% of arrivals, demonstrating the important role of domestic carriers in facilitating international travel to the country.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 21,
+    "bbox": [
+      72.02,
+      174.68,
+      556.97,
+      217.82
+    ],
+    "text": "Indian airlines also represented a substantial share of arrivals, with IndiGo and Air India recording 32,385 and 11,298 arrivals, respectively. Their combined contribution of 19.81% reflects the importance of connectivity with Sri Lanka's largest source market.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 21,
+    "bbox": [
+      72.02,
+      233.36,
+      561.43,
+      288.17
+    ],
+    "text": "Meanwhile, Qatar Airways, Etihad Airways and Emirates accounted for 6.9%, 6.1% and 5.61% of total arrivals, respectively. Along with Fly Dubai and Air Arabia, these Gulf-based carriers collectively contributed approximately 23%, highlighting the importance of Gulf aviation hubs in connecting Sri Lanka with international markets.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 21,
+    "bbox": [
+      72.02,
+      302.63,
+      561.46,
+      385.01
+    ],
+    "text": "Beyond the major regional carriers, other Asian airlines also contributed to tourist arrivals, with Chinese airlines collectively accounting for 4.37%, followed by Air Asia (1.84%) and Singapore Airlines (1.65%). European airlines made a further notable contribution, collectively accounting for 13.78% of total arrivals. Meanwhile, airlines outside the individually identified carriers represented 9.62%, indicating the contribution of a wider range of international airlines to arrivals during the month.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 21,
+    "bbox": [
+      72.02,
+      399.35,
+      561.43,
+      467.95
+    ],
+    "text": "Overall, the airline distribution indicates that tourist arrivals in November were supported by a combination of domestic carriers, neighbouring-country airlines and major international transit operators. The substantial contributions from Sri Lankan, Indian and Gulf-based airlines underline the importance of regional connectivity and international transit networks in facilitating access to Sri Lanka.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 21,
+    "bbox": [
+      575.16,
+      8.73,
+      590.47,
+      21.04
+    ],
+    "text": "19",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 22,
+    "bbox": [
+      72.02,
+      18.45,
+      307.46,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 22,
+    "bbox": [
+      76.58,
+      54.51,
+      563.79,
+      95.36
+    ],
+    "text": "Top ten markets versus main last departure airports and main airlines to Sri Lanka",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      18.0
+    ]
+  },
+  {
+    "page_number": 22,
+    "bbox": [
+      76.58,
+      104.09,
+      219.73,
+      124.16
+    ],
+    "text": "November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      18.0
+    ]
+  },
+  {
+    "page_number": 22,
+    "bbox": [
+      76.58,
+      142.88,
+      570.22,
+      156.26
+    ],
+    "text": "Table 5. Top ten markets vs. main last departure airports to Sri Lanka, November 2026",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 22,
+    "bbox": [
+      61.46,
+      417.11,
+      553.08,
+      490.03
+    ],
+    "text": "An analysis of the main last departure ports of the top 10 source markets reveals distinct differences in departure patterns, reflecting the geographical location of source markets and their international air connectivity. While travellers from neighbouring markets tend to rely more on their domestic departure ports, Gulf transit hubs play a significant role in connecting several European and long-haul markets with Sri Lanka.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 22,
+    "bbox": [
+      61.46,
+      499.57,
+      553.11,
+      602.23
+    ],
+    "text": "India demonstrates the strongest reliance on domestic departure ports, with Mumbai and Chennai emerging as the leading gateways. Together with Delhi and Bangalore, these four airports account for 74% of Indian arrivals, highlighting the importance of direct air connectivity between India and Sri Lanka. A similar preference for domestic departure points is observed in the United Kingdom and Russia, where London and Moscow account for 46.2% and 32.8% of arrivals, respectively. However, 39.3% of Russian travellers departed through a range of other ports rather than the major individually identified gateways.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 22,
+    "bbox": [
+      61.46,
+      611.8,
+      553.07,
+      714.58
+    ],
+    "text": "In contrast, international transit hubs make a substantial contribution to several other markets. This is particularly evident among German travellers, for whom Gulf hubs collectively account for 52.1% of arrivals. These hubs also contribute approximately .33% of British arrivals and 41.1% of Polish arrivals, demonstrating their importance in facilitating long-haul travel to Sri Lanka. A considerable share of Polish travellers (36.7%) used departure ports outside the major identified gateways. Doha also emerges as the leading last departure port for both France and the United States, accounting for 21.2% and 13.2% of their respective arrivals.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 22,
+    "bbox": [
+      578.04,
+      6.33,
+      593.35,
+      18.64
+    ],
+    "text": "20",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 23,
+    "bbox": [
+      72.02,
+      18.45,
+      307.46,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 23,
+    "bbox": [
+      57.26,
+      72.06,
+      551.94,
+      189.74
+    ],
+    "text": "The Chinese market shows a combination of domestic and regional departure points, with Shanghai and Hong Kong together accounting for 46.7% of arrivals, while other departure ports, beyond the major identified gateways, collectively accounted for 35.2% of Chinese arrivals. Similarly, Australian arrivals are mainly associated with Melbourne (29.6%) and Singapore (23.7%), reflecting the importance of regional connections in addition to domestic departure points. In the Maldives market, Male and Dubai jointly account for 57.6% of arrivals, indicating the contribution of both direct regional connectivity and international transit connections.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 23,
+    "bbox": [
+      57.26,
+      199.28,
+      551.96,
+      272.21
+    ],
+    "text": "Overall, the findings highlight the varying importance of domestic departure airports and international transit hubs across Sri Lanka's major source markets. While direct regional connectivity is particularly important for neighbouring markets, Gulf hubs serve as important connecting points for several European and long-haul markets. This demonstrates the role of international air connectivity in supporting tourist arrivals to Sri Lanka.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 23,
+    "bbox": [
+      576.24,
+      5.73,
+      591.55,
+      18.04
+    ],
+    "text": "21",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 24,
+    "bbox": [
+      72.02,
+      18.45,
+      307.46,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 24,
+    "bbox": [
+      54.02,
+      54.42,
+      462.2,
+      67.8
+    ],
+    "text": "Table 6. Top ten markets vs. main airlines to Sri Lanka, November 2026",
+    "fonts": [
+      "Helvetica",
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 24,
+    "bbox": [
+      67.22,
+      310.91,
+      556.51,
+      393.29
+    ],
+    "text": "The airline usage patterns across the top 10 source markets indicate that arrivals to Sri Lanka are generally concentrated among a relatively small number of airlines, although the level of concentration varies across markets. While some markets depend heavily on one or two airlines, others show a more diversified distribution. These differences may be influenced by direct flight availability, airline connectivity, transit routes and the presence of national carriers.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 24,
+    "bbox": [
+      67.22,
+      407.75,
+      556.25,
+      476.35
+    ],
+    "text": "India, the leading source market, shows a high concentration of arrivals among a few airlines. IndiGo accounts for the largest share (41.7%), followed by Sri Lankan Airlines (34.34%). Together, they account for 76.04% of Indian arrivals, while Air India contributes a further 13.67%. This dominance may be associated with geographical proximity and frequent flight connectivity between the two countries.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 24,
+    "bbox": [
+      67.22,
+      490.69,
+      556.44,
+      545.47
+    ],
+    "text": "A similar pattern is observed in the Russian market, where Azur Air and Aeroflot account for 44.55% and 25.09% of arrivals, respectively. In contrast, only 1.43% of Russian arrivals travel through Sri Lankan Airlines. This may reflect the strong presence of Russian carriers and their direct or charter flight connections with Sri Lanka.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 24,
+    "bbox": [
+      67.22,
+      559.93,
+      556.46,
+      656.14
+    ],
+    "text": "Sri Lankan Airlines plays a significant role in several other source markets, particularly Australia and the United Kingdom, where it accounts for 41.9% and 35.79% of arrivals, respectively. In the UK, British Airways (17.85%) and Qatar Airways (14.92%) are the next leading carriers. For Australia, Singapore Airlines ranks second with 19.42%, while other airlines collectively account for 25.15%. These findings highlight the strong position of Sri Lankan Airlines in both markets, alongside the availability of alternative carriers and connecting routes.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 24,
+    "bbox": [
+      67.22,
+      670.6,
+      556.16,
+      780.46
+    ],
+    "text": "The Chinese market shows a more diversified pattern, with China Eastern Airlines accounting for the largest share (34.73%), followed by Cathay Pacific (21.98%) and Sri Lankan Airlines (11.79%). Other airlines collectively account for 23.31% of Chinese arrivals. Similarly, Germany, France and the United States demonstrate relatively diversified airline usage patterns. Sri Lankan Airlines leads the German and American markets, while Qatar Airways holds the largest share in France. Emirates, Turkish Airlines, Etihad Airways and other international carriers also make notable contributions across these markets, highlighting the importance of connecting flights through major international aviation hubs.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 24,
+    "bbox": [
+      578.28,
+      4.89,
+      593.59,
+      17.2
+    ],
+    "text": "22",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 25,
+    "bbox": [
+      72.02,
+      18.45,
+      307.46,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 25,
+    "bbox": [
+      76.58,
+      77.36,
+      552.52,
+      160.82
+    ],
+    "text": "The Polish market also shows a diversified pattern, with no single airline dominating, while other airlines collectively account for 36.74% of arrivals. In contrast, the Maldives market shows a strong concentration, with Emirates accounting for 52.24% of arrivals, followed by Sri Lankan Airlines with 29.85%. Emirates' extensive international network and connecting services through Dubai may partly explain its significant contribution.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 25,
+    "bbox": [
+      76.58,
+      169.16,
+      552.45,
+      251.54
+    ],
+    "text": "Overall, the findings reveal considerable differences in airline usage across the major source markets. While some markets rely heavily on a limited number of carriers, others benefit from a wider range of airline connections. Sri Lankan Airlines maintains a particularly important position across several key markets, highlighting its contribution to international connectivity and the importance of maintaining and strengthening air links with major tourism source markets.",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 25,
+    "bbox": [
+      576.12,
+      5.73,
+      591.43,
+      18.04
+    ],
+    "text": "23",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 26,
+    "bbox": [
+      72.02,
+      18.45,
+      307.46,
+      30.76
+    ],
+    "text": "Monthly Tourist Arrivals Report November 2026",
+    "fonts": [
+      "Helvetica"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 26,
+    "bbox": [
+      190.25,
+      402.62,
+      416.45,
+      414.93
+    ],
+    "text": "Sri Lanka Tourism Development Authority",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 26,
+    "bbox": [
+      186.29,
+      422.18,
+      417.53,
+      434.49
+    ],
+    "text": "Research & International Relations Division",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 26,
+    "bbox": [
+      235.13,
+      441.76,
+      368.54,
+      454.07
+    ],
+    "text": "011 2426800 Ext. 151/155",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 26,
+    "bbox": [
+      235.01,
+      461.2,
+      368.66,
+      473.51
+    ],
+    "text": "research@srilanka.travel",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 26,
+    "bbox": [
+      247.61,
+      480.82,
+      355.88,
+      495.27
+    ],
+    "text": "www.sltda.gov.lk",
+    "fonts": [
+      "Helvetica,Bold"
+    ],
+    "sizes": [
+      9.960000038146973,
+      12.960000038146973
+    ]
+  }
+]
