@@ -1,26 +1,8 @@
 # 🇱🇰 #SriLanka `Datasets`
 
-**2** datasets, with **190** documents (**499.0 MB**).
+**1** datasets, with **142** documents (**376.1 MB**).
 
-## 001 🌴 Tourism Weekly Reports
-
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_18:34:08-green)
-
-[https://github.com/nuuuwan/lk_tourism/tree/data_lk_tourism_weekly_reports/data/lk_tourism_weekly_reports](https://github.com/nuuuwan/lk_tourism/tree/data_lk_tourism_weekly_reports/data/lk_tourism_weekly_reports)
-
-Report on Weekly Tourist Arrivals to Sri Lanka.
-
-- [**48** documents](https://github.com/nuuuwan/lk_tourism/tree/data_lk_tourism_weekly_reports/data/lk_tourism_weekly_reports) (**122.9 MB**), from **2023-01-01** to **2026-12-01**, scraped from [https://www.sltda.gov.lk](https://www.sltda.gov.lk)
-
-- In **JSON**, **PDF**, **TXT** & **🤗 Hugging Face**
-
-- In **English**
-
-- 🎓 Cite as **[arXiv:2510.04124](https://arxiv.org/abs/2510.04124) [cs.CL]**
-
-![Chart](https://raw.githubusercontent.com/nuuuwan/lk_tourism/refs/heads/data_lk_tourism_weekly_reports/data/lk_tourism_weekly_reports/docs_by_month_and_lang.png)
-
-## 002 🌴 Tourism Monthly Reports
+## 001 🌴 Tourism Monthly Reports
 
 ![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_18:34:28-green)
 
